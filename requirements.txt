@@ -1,0 +1,24 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+
+# ── Time-series models ────────────────────────────────────────────────────────
+statsmodels>=0.14.1
+
+# ── Deep learning (optional — LSTM tab only) ──────────────────────────────────
+# Uncomment to enable the LSTM model.
+# tensorflow>=2.15.0
+
+# ── Dashboard & visualisation ─────────────────────────────────────────────────
+streamlit>=1.32.0
+plotly>=5.20.0
+
+# ── HTTP client & env ─────────────────────────────────────────────────────────
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# ── Dev / quality ─────────────────────────────────────────────────────────────
+black>=24.0
+flake8>=7.0
+pytest>=8.0
